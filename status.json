@@ -1,5 +1,5 @@
 {
- "checked_at": 1796239333,
+ "checked_at": 1796246806,
  "sites": [
   {
    "name": "Flame Comics",
@@ -11,7 +11,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 3509,
+   "ms": 271,
    "detail": "",
    "final_url": "https://flamecomics.xyz"
   },
@@ -23,10 +23,10 @@
     "Scans",
     "Manhwa"
    ],
-   "status": "down",
-   "code": null,
-   "ms": 8178,
-   "detail": "Délai dépassé",
+   "status": "up",
+   "code": 403,
+   "ms": 116,
+   "detail": "Protégé (Cloudflare)",
    "final_url": "https://reaperscans.com"
   },
   {
@@ -39,7 +39,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 964,
+   "ms": 194,
    "detail": "Redirige vers asurascans.com",
    "final_url": "https://asurascans.com/"
   },
@@ -52,7 +52,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 1038,
+   "ms": 230,
    "detail": "Redirige vers qimanga.com",
    "final_url": "https://qimanga.com/"
   },
@@ -65,7 +65,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 607,
+   "ms": 351,
    "detail": "",
    "final_url": "https://hivetoons.org"
   },
@@ -78,7 +78,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 998,
+   "ms": 958,
    "detail": "Redirige vers manhuatop.org",
    "final_url": "https://manhuatop.org/kunmanga-down-top-best-kunmanga-alternatives-you-should-try-104034/"
   },
@@ -91,7 +91,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 291,
+   "ms": 1205,
    "detail": "",
    "final_url": "https://mangadex.org/edge/challenge?src=Lw"
   },
@@ -104,7 +104,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 182,
+   "ms": 149,
    "detail": "",
    "final_url": "https://www.natomanga.com"
   },
@@ -117,7 +117,7 @@
    ],
    "status": "down",
    "code": 200,
-   "ms": 126,
+   "ms": 284,
    "detail": "Saisi (anti-piratage)",
    "final_url": "https://coda-cj.jp/closed.html?from=bato.to"
   },
@@ -130,7 +130,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 2380,
+   "ms": 3159,
    "detail": "Redirige vers m.webtoons.com",
    "final_url": "https://m.webtoons.com/en/"
   },
@@ -143,7 +143,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 612,
+   "ms": 1076,
    "detail": "Redirige vers m.tapas.io",
    "final_url": "https://m.tapas.io/"
   },
@@ -156,7 +156,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 983,
+   "ms": 1307,
    "detail": "",
    "final_url": "https://www.lezhinus.com/en"
   },
@@ -168,11 +168,11 @@
     "Scans",
     "Manhwa"
    ],
-   "status": "down",
-   "code": null,
-   "ms": 8434,
-   "detail": "Délai dépassé",
-   "final_url": "https://drakecomic.org"
+   "status": "up",
+   "code": 200,
+   "ms": 712,
+   "detail": "Redirige vers drakecomic.net",
+   "final_url": "https://drakecomic.net/"
   },
   {
    "name": "Luminous Scans",
@@ -184,7 +184,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 1654,
+   "ms": 2032,
    "detail": "",
    "final_url": "https://luminouscomics.org"
   },
@@ -195,10 +195,10 @@
    "tags": [
     "Agrégateur"
    ],
-   "status": "down",
-   "code": null,
-   "ms": 8143,
-   "detail": "Délai dépassé",
+   "status": "up",
+   "code": 200,
+   "ms": 1044,
+   "detail": "",
    "final_url": "https://manhuaplus.com"
   },
   {
@@ -210,7 +210,7 @@
    ],
    "status": "up",
    "code": 200,
-   "ms": 625,
+   "ms": 132,
    "detail": "",
    "final_url": "https://www.mangakakalot.gg"
   }
